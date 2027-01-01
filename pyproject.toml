@@ -5,7 +5,7 @@ description = "MCP server for generating Minecraft structures from natural langu
 authors = [{name = "josh"}]
 requires-python = ">=3.10"
 dependencies = [
-    "mcp>=0.9.0",
+    "mcp>=0.9.0,<2",
     "mcschematic>=11.0.0",
     "pydantic>=2.0.0",
 ]
